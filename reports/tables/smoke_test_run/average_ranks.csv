@@ -1,0 +1,6 @@
+model,average_rank,n_datasets
+TabPFN_3.5,1.0,1
+CatBoost,2.0,1
+MLP,3.0,1
+LightGBM,4.0,1
+XGBoost,5.0,1

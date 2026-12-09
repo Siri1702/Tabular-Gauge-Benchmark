@@ -1,0 +1,2 @@
+dataset,XGBoost,LightGBM,CatBoost,MLP,TabPFN_3.5
+smoke_test,0.0883,0.0162,0.0325,0.021,0.0
