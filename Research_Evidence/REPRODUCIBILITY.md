@@ -49,7 +49,7 @@ Preprocessing is performed through the respective model implementations and wrap
 The Stage-II training-size grid is:
 
 \[
-N \in \{25, 50, 100, 200, 300, 500, 750, 1000, \text{full}\}.
+N in \{25, 50, 100, 200, 300, 500, 750, 1000, full}.
 \]
 
 Five random seeds are used: `0, 1, 2, 3, 4`. For each dataset, seed, and training size, a stratified subsample is drawn without replacement using:
